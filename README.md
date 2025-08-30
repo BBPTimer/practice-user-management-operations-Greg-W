@@ -1,0 +1,1 @@
+Practiced creating a database and table, using INSERT/UPDATE/DELETE/SELECT queries, filtering with WHERE clause, using aliases and calculated fields, and using compound conditions. Also practiced using SELECT statements. My biggest challenge was learning MySQL Workbench, as my SQL UI experience is with sims.
